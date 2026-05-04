@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Кликер ВК: Топ игроков</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Кликер ВК</h1>
+
+        <!-- Блок авторизации -->
+        <div id="authBlock" style="display: none;">
+            <img id="userPhoto" src="" alt="Фото игрока" class="user-photo">
+            <p>Привет, <span id="userName"></span>!</p>
+        </div>
+
+        <p id="score">Очки: 0</p>
+        <button id="clickButton" disabled>Нажми меня!</button>
+        <button id="resetButton" disabled>Сбросить</button>
+        
+        <!-- Кнопка для сохранения результата в топ -->
+        <button id="saveScoreButton" disabled>Сохранить в топ</button>
+
+        <h2>Топ игроков</h2>
+        <table id="scoreTable" class="score-table">
+            <thead>
+                <tr><th>Место</th><th>Игрок</th><th>Очки</th></tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <script src="https://vk.com/js/api/openapi.js?169"></script>
+    <script src="script.js"></script>
+</body>
+</html>

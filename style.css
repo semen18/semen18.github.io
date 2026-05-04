@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.game-container {
+    background: white;
+    padding: 25px 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+h1 {
+    color: #333;
+}
+#clickButton {
+    padding: 12px 28px;
+    font-size: 18px;
+    margin-top: 20px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background-color: #4caf50;
+    color: white;
+}
+#resetButton, #saveScoreButton {
+    margin-top: 15px;
+    padding: 8px 20px;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+}
+#resetButton {
+    background-color: #f44336;
+    color: white;
+}
+#saveScoreButton {
+    background-color: #2196F3;
+    color: white;
+}
+.score-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+}
+.score-table th, .score-table td {
+    border: 1px solid #ddd;
+    padding: 8px 12px;
+    text-align: center;
+}
+.score-table th {
+    background-color: #4caf50;
+    color: white;
+}
+.score-table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+.user-photo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 10px;
+    vertical-align: middle;
+}

@@ -1,0 +1,14 @@
+{
+  "name": "klicker",
+  "description": "Простая игра-кликер с таблицей лидеров.",
+  "version": "1.0",
+  "app_type": "game",
+  "developer": {
+    "name": "Семен",
+    "email": "sem77228@gmail.com"
+  },
+  "screen_list": [
+    "index.html"
+  ],
+  "start_url": "index.html"
+}
